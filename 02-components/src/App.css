@@ -1,0 +1,66 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+header{
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+header h1{
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p{
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+main{
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card{
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card h2{
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.card p{
+  color: #475569;
+}
+
+footer{
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  background: #0f172a;
+  color: white;
+}
